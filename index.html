@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Loopstudios landing page</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="navcard">
+
+    <div>
+      <a href=""><img src="./images/logo.svg" alt="logo"></a>
+      <img src="./images/icon-close.svg" onclick="removeNavcard()" alt="close">
+    </div>
+
+    <ul>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">Events</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Support</a></li>
+      <li><i class="fa-solid fa-bars"></i></li>
+    </ul>
+  </div>
+
+  <div class="wrapper">
+    <header>
+      <a href="#"><img src="./images/logo.svg" alt="logo"></a>
+
+      <nav>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Support</a></li>
+          <li><i class="fa-solid fa-bars"></i></li>
+        </ul>
+      </nav>
+
+      <img id="hamburger" src="./images/icon-hamburger.svg" onclick="showNavcard()" alt="hamburger menu">
+
+    </header>
+    <section class="hero_section">
+      <div>
+        <h1>
+          Immersive experiences that deliver
+        </h1>
+      </div>
+    </section>
+  </div>
+
+  <section class="interactive">
+    <div class="interactive_image">
+      <img src="./images/desktop/image-interactive.jpg" alt="interact">
+    </div>
+    <div class="interactive_content">
+      <h1>The leader in interactive VR</h1>
+      <p>
+        Founded in 2011, Loopstudios has been producing world-class virtual reality
+        projects for some of the best companies around the globe. Our award-winning
+        creations have transformed businesses through digital experiences that bind
+        to their brand.
+      </p>
+    </div>
+  </section>
+
+  <section class="creations-section">
+    <div class="creations-header">
+      <h2>OUR CREATIONS</h2>
+      <button class="see-all">SEE ALL</button>
+    </div>
+
+    <div class="creations-grid">
+      <div class="card">
+        <img src="./images/desktop/image-deep-earth.jpg" alt="Deep Earth">
+        <h3>DEEP EARTH</h3>
+      </div>
+      <div class="card">
+        <img src="./images/desktop/image-night-arcade.jpg" alt="Night Arcade">
+        <h3>NIGHT ARCADE</h3>
+      </div>
+      <div class="card">
+        <img src="./images/desktop/image-soccer-team.jpg" alt="Soccer Team VR">
+        <h3>SOCCER TEAM VR</h3>
+      </div>
+      <div class="card">
+        <img src="./images/desktop/image-grid.jpg" alt="The Grid">
+        <h3>THE GRID</h3>
+      </div>
+      <div class="card">
+        <img src="./images/desktop/image-from-above.jpg" alt="From Up Above VR">
+        <h3>FROM UP ABOVE VR</h3>
+      </div>
+      <div class="card">
+        <img src="./images/desktop/image-pocket-borealis.jpg" alt="Pocket Borealis">
+        <h3>POCKET BOREALIS</h3>
+      </div>
+      <div class="card">
+        <img src="./images/desktop/image-curiosity.jpg" alt="The Curiosity">
+        <h3>THE CURIOSITY</h3>
+      </div>
+      <div class="card">
+        <img src="./images/desktop/image-fisheye.jpg" alt="Make It Fisheye">
+        <h3>MAKE IT FISHEYE</h3>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+  <div class="footer-container">
+  
+    <div class="footer-left">
+      <h2 class="logo">loopstudios</h2>
+      <ul class="footer-nav">
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-right">
+      <div class="social-icons">
+        <a href="#"><img src="./images/icon-facebook.svg" alt="Facebook"></a>
+        <a href="#"><img src="./images/icon-twitter.svg" alt="Twitter"></a>
+        <a href="#"><img src="./images/icon-pinterest.svg" alt="Pinterest"></a>
+        <a href="#"><img src="./images/icon-instagram.svg" alt="Instagram"></a>
+      </div>
+      <p>© 2023 Loopstudios. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+
+</html>
+<!--
+About
+Careers
+Events
+Products
+Support
+
+Immersive experiences that deliver
+
+The leader in interactive VR
+
+Founded in 2011, Loopstudios has been producing world-class virtual reality
+projects for some of the best companies around the globe. Our award-winning
+creations have transformed businesses through digital experiences that bind
+to their brand.
+
+Our creations
+
+See all
+
+Deep earth
+Night arcade
+Soccer team VR
+The grid
+From up above VR
+Pocket borealis
+The curiosity
+Make it fisheye
+
+About
+Careers
+Events
+Products
+Support
+
+© 2021 Loopstudios. All rights reserved.
+
+<div class="attribution">
+  Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+  Coded by <a href="#">Your Name Here</a>.
+</div>-->
